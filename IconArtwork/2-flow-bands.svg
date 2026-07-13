@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="g-system" gradientUnits="userSpaceOnUse" x1="400" y1="0" x2="624" y2="0">
+      <stop offset="0" stop-color="#30D158"/>
+      <stop offset="1" stop-color="#0A84FF"/>
+    </linearGradient>
+    <linearGradient id="g-battery" gradientUnits="userSpaceOnUse" x1="400" y1="0" x2="624" y2="0">
+      <stop offset="0" stop-color="#30D158"/>
+      <stop offset="1" stop-color="#FF9F0A"/>
+    </linearGradient>
+    <linearGradient id="g-devices" gradientUnits="userSpaceOnUse" x1="400" y1="0" x2="624" y2="0">
+      <stop offset="0" stop-color="#30D158"/>
+      <stop offset="1" stop-color="#BF5AF2"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g-system)" d="M 400 228 C 494 228, 530 190, 624 190 L 624 410 C 530 410, 494 448, 400 448 Z"/>
+  <path fill="url(#g-battery)" d="M 400 448 C 494 448, 530 448, 624 448 L 624 640 C 530 640, 494 640, 400 640 Z"/>
+  <path fill="url(#g-devices)" d="M 400 640 C 494 640, 530 678, 624 678 L 624 834 C 530 834, 494 796, 400 796 Z"/>
+</svg>

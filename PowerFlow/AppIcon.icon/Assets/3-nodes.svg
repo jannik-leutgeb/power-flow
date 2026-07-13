@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Source block (left, green) — rounded outside, flat toward the flow. -->
+  <path fill="#30D158" d="M 180 228 H 388 Q 400 228 400 240 V 784 Q 400 796 388 796 H 180 Q 140 796 140 756 V 268 Q 140 228 180 228 Z"/>
+  <!-- Consumer blocks (right): system blue, battery orange, devices purple. -->
+  <path fill="#0A84FF" d="M 636 190 H 844 Q 884 190 884 230 V 370 Q 884 410 844 410 H 636 Q 624 410 624 398 V 202 Q 624 190 636 190 Z"/>
+  <path fill="#FF9F0A" d="M 636 448 H 844 Q 884 448 884 488 V 600 Q 884 640 844 640 H 636 Q 624 640 624 628 V 460 Q 624 448 636 448 Z"/>
+  <path fill="#BF5AF2" d="M 636 678 H 844 Q 884 678 884 718 V 794 Q 884 834 844 834 H 636 Q 624 834 624 822 V 690 Q 624 678 636 678 Z"/>
+</svg>
